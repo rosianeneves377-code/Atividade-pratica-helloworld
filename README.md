@@ -1,1 +1,1 @@
-# Atividade-pr-tica-hello-world
+# Atividade-pratica-hello-world
